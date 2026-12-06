@@ -38,7 +38,3 @@ This project is intended as a learning and experimentation repo, so expect the i
 - Expiration and TTL support
 - Persistence and snapshotting
 - Optional client compatibility checks
-
-## Notes
-
-The project name is `redix`, a playful nod to Redis-inspired learning. The icon in this README is a simple Redis-style logo to represent the learning journey.
