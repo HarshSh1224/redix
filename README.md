@@ -1,7 +1,5 @@
 # Building my own Redis
-
-![Redis logo](assets/redis-logo.png)
-
+<img src="assets/redis-logo.png" alt="Redis logo" width="300" class="center-img">
 This project is a Java-based experiment in building a Redis-like in-memory database from the ground up. The goal is to explore how Redis works internally: networking, command parsing, data structures, persistence, and performance tuning.
 
 ## Why build this?
